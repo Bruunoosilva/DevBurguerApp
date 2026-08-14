@@ -1,0 +1,9 @@
+# Flutter gera codigo nativo de plataforma que nao representa o projeto.
+# Marca essas pastas para que o GitHub detecte a linguagem real (Dart).
+android/** linguist-vendored
+ios/** linguist-vendored
+linux/** linguist-vendored
+macos/** linguist-vendored
+windows/** linguist-vendored
+web/** linguist-vendored
+assets/www/** linguist-vendored
